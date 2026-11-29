@@ -2,14 +2,13 @@
 
 @layer base {
   :root {
-    --bg-canvas: #f8fafc;
-    --bg-surface: #ffffff;
-    --border-subtle: #e2e8f0;
-    --text-primary: #0f172a;
-    --text-secondary: #475569;
-    --text-muted: #64748b;
-    --accent-primary: #0f766e;
-    --accent-secondary: #0369a1;
+    --bg-canvas: #090d16;
+    --bg-surface: #0f1624;
+    --bg-elevated: #151e30;
+    --border-subtle: #1e293b;
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --accent-teal: #14b8a6;
   }
 
   html,
@@ -18,6 +17,7 @@
     color: var(--text-primary);
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
     -webkit-font-smoothing: antialiased;
+    color-scheme: dark;
   }
 }
 
@@ -25,18 +25,18 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Subtle custom scrollbars for wide data tables */
+/* Crisp dark enterprise scrollbars */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: transparent;
+  background: #090d16;
 }
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: #243247;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+  background: #334155;
 }
