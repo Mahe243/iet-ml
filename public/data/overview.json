@@ -1,0 +1,958 @@
+{
+  "summary": {
+    "total_stations": 8506,
+    "eligible_stations": 6124,
+    "ineligible_stations": 2382,
+    "weighted_observations": 1790610,
+    "original_cells": 10526856,
+    "total_observed_rows": 8380127,
+    "total_expected_rows": 7932761.27,
+    "network_oe": 1.0564,
+    "total_connector_hours": 121696824.0,
+    "total_connectors": 97478,
+    "total_piles": 77535,
+    "total_power_kw": 4149820.0,
+    "model_specifications": 3,
+    "cv_folds": 5,
+    "fold_seed": 11,
+    "coverage_months": [
+      "2025-01",
+      "2025-07"
+    ],
+    "coverage_days": 62,
+    "spring_festival_window": [
+      "2025-01-28",
+      "2025-01-31"
+    ],
+    "thresholds": {
+      "min_observed_rows": 30,
+      "min_connector_hours": 3000
+    },
+    "oe_percentiles_eligible": {
+      "p1": 0.06344727548816795,
+      "p5": 0.13072896799639083,
+      "p25": 0.4411209896053493,
+      "p50": 0.8750810634333543,
+      "p75": 1.5555141671356159,
+      "p95": 3.2045033495977284
+    }
+  },
+  "daily_series": [
+    {
+      "date": "2025-01-01",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 39794,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.5417
+    },
+    {
+      "date": "2025-01-02",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 37464,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.5099
+    },
+    {
+      "date": "2025-01-03",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 47726,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.6496
+    },
+    {
+      "date": "2025-01-04",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 37825,
+      "expected": 70101.84,
+      "exposure": 1710072.0,
+      "oe": 0.5396
+    },
+    {
+      "date": "2025-01-05",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 36320,
+      "expected": 70101.84,
+      "exposure": 1710072.0,
+      "oe": 0.5181
+    },
+    {
+      "date": "2025-01-06",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 38281,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.5211
+    },
+    {
+      "date": "2025-01-07",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 37885,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.5157
+    },
+    {
+      "date": "2025-01-08",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 45442,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.6185
+    },
+    {
+      "date": "2025-01-09",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 43501,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.5921
+    },
+    {
+      "date": "2025-01-10",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 46176,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.6285
+    },
+    {
+      "date": "2025-01-11",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 33480,
+      "expected": 70101.84,
+      "exposure": 1710072.0,
+      "oe": 0.4776
+    },
+    {
+      "date": "2025-01-12",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 32482,
+      "expected": 70101.84,
+      "exposure": 1710072.0,
+      "oe": 0.4634
+    },
+    {
+      "date": "2025-01-13",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 33715,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.4589
+    },
+    {
+      "date": "2025-01-14",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 47204,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.6425
+    },
+    {
+      "date": "2025-01-15",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 68963,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.9387
+    },
+    {
+      "date": "2025-01-16",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 64665,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 0.8802
+    },
+    {
+      "date": "2025-01-17",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 95968,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 1.3063
+    },
+    {
+      "date": "2025-01-18",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 113269,
+      "expected": 70101.84,
+      "exposure": 1710072.0,
+      "oe": 1.6158
+    },
+    {
+      "date": "2025-01-19",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 106631,
+      "expected": 70101.84,
+      "exposure": 1710072.0,
+      "oe": 1.5211
+    },
+    {
+      "date": "2025-01-20",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 114132,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 1.5535
+    },
+    {
+      "date": "2025-01-21",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 114189,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 1.5543
+    },
+    {
+      "date": "2025-01-22",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 119988,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 1.6332
+    },
+    {
+      "date": "2025-01-23",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 123596,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 1.6823
+    },
+    {
+      "date": "2025-01-24",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 123837,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 1.6856
+    },
+    {
+      "date": "2025-01-25",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 99959,
+      "expected": 70101.84,
+      "exposure": 1710072.0,
+      "oe": 1.4259
+    },
+    {
+      "date": "2025-01-26",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 95999,
+      "expected": 70101.84,
+      "exposure": 1710072.0,
+      "oe": 1.3694
+    },
+    {
+      "date": "2025-01-27",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 98343,
+      "expected": 73466.64,
+      "exposure": 1710072.0,
+      "oe": 1.3386
+    },
+    {
+      "date": "2025-01-28",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 47220,
+      "expected": 52494.53,
+      "exposure": 1710072.0,
+      "oe": 0.8995
+    },
+    {
+      "date": "2025-01-29",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 45138,
+      "expected": 52494.53,
+      "exposure": 1710072.0,
+      "oe": 0.8599
+    },
+    {
+      "date": "2025-01-30",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 55174,
+      "expected": 52494.53,
+      "exposure": 1710072.0,
+      "oe": 1.051
+    },
+    {
+      "date": "2025-01-31",
+      "month": "2025-01",
+      "active_stations": 6224,
+      "observed": 58264,
+      "expected": 52494.53,
+      "exposure": 1710072.0,
+      "oe": 1.1099
+    },
+    {
+      "date": "2025-07-01",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 204630,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.0871
+    },
+    {
+      "date": "2025-07-02",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 210376,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.1177
+    },
+    {
+      "date": "2025-07-03",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 203283,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.08
+    },
+    {
+      "date": "2025-07-04",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 232758,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.2366
+    },
+    {
+      "date": "2025-07-05",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 213216,
+      "expected": 179605.56,
+      "exposure": 2215632.0,
+      "oe": 1.1871
+    },
+    {
+      "date": "2025-07-06",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 204239,
+      "expected": 179605.56,
+      "exposure": 2215632.0,
+      "oe": 1.1372
+    },
+    {
+      "date": "2025-07-07",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 214364,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.1388
+    },
+    {
+      "date": "2025-07-08",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 203066,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.0788
+    },
+    {
+      "date": "2025-07-09",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 207265,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.1011
+    },
+    {
+      "date": "2025-07-10",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 200231,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.0638
+    },
+    {
+      "date": "2025-07-11",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 229143,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.2174
+    },
+    {
+      "date": "2025-07-12",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 204979,
+      "expected": 179605.56,
+      "exposure": 2215632.0,
+      "oe": 1.1413
+    },
+    {
+      "date": "2025-07-13",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 200451,
+      "expected": 179605.56,
+      "exposure": 2215632.0,
+      "oe": 1.1161
+    },
+    {
+      "date": "2025-07-14",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 215019,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.1423
+    },
+    {
+      "date": "2025-07-15",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 190663,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.0129
+    },
+    {
+      "date": "2025-07-16",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 199045,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.0575
+    },
+    {
+      "date": "2025-07-17",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 212733,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.1302
+    },
+    {
+      "date": "2025-07-18",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 232341,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.2344
+    },
+    {
+      "date": "2025-07-19",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 195611,
+      "expected": 179605.56,
+      "exposure": 2215632.0,
+      "oe": 1.0891
+    },
+    {
+      "date": "2025-07-20",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 175546,
+      "expected": 179605.56,
+      "exposure": 2215632.0,
+      "oe": 0.9774
+    },
+    {
+      "date": "2025-07-21",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 206677,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.098
+    },
+    {
+      "date": "2025-07-22",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 209595,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.1135
+    },
+    {
+      "date": "2025-07-23",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 211610,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.1242
+    },
+    {
+      "date": "2025-07-24",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 198818,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.0563
+    },
+    {
+      "date": "2025-07-25",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 212059,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.1266
+    },
+    {
+      "date": "2025-07-26",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 198061,
+      "expected": 179605.56,
+      "exposure": 2215632.0,
+      "oe": 1.1028
+    },
+    {
+      "date": "2025-07-27",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 181541,
+      "expected": 179605.56,
+      "exposure": 2215632.0,
+      "oe": 1.0108
+    },
+    {
+      "date": "2025-07-28",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 190694,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.0131
+    },
+    {
+      "date": "2025-07-29",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 177011,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 0.9404
+    },
+    {
+      "date": "2025-07-30",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 199719,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 1.061
+    },
+    {
+      "date": "2025-07-31",
+      "month": "2025-07",
+      "active_stations": 7925,
+      "observed": 142753,
+      "expected": 188228.6,
+      "exposure": 2215632.0,
+      "oe": 0.7584
+    }
+  ],
+  "site_categories": [
+    {
+      "category": "其他",
+      "label_en": "Other",
+      "stations": 2557,
+      "eligible_stations": 1907,
+      "observed": 3511989,
+      "expected": 3256492.59,
+      "aggregate_oe": 1.0785,
+      "median_oe": 0.6788,
+      "connectors": 31608,
+      "power_kw": 1164676.2
+    },
+    {
+      "category": "公共机构",
+      "label_en": "Public Institutions",
+      "stations": 1781,
+      "eligible_stations": 1299,
+      "observed": 1895990,
+      "expected": 1766952.16,
+      "aggregate_oe": 1.073,
+      "median_oe": 0.6497,
+      "connectors": 19959,
+      "power_kw": 1113602.1
+    },
+    {
+      "category": "居住区",
+      "label_en": "Residential Areas",
+      "stations": 1541,
+      "eligible_stations": 1095,
+      "observed": 554885,
+      "expected": 585522.91,
+      "aggregate_oe": 0.9477,
+      "median_oe": 0.8246,
+      "connectors": 14269,
+      "power_kw": 338302.0
+    },
+    {
+      "category": "企事业单位",
+      "label_en": "Enterprises & Institutions",
+      "stations": 1090,
+      "eligible_stations": 611,
+      "observed": 254629,
+      "expected": 248616.34,
+      "aggregate_oe": 1.0242,
+      "median_oe": 0.6086,
+      "connectors": 11865,
+      "power_kw": 271408.0
+    },
+    {
+      "category": "大型建筑配建停车场",
+      "label_en": "Large Building Parking",
+      "stations": 532,
+      "eligible_stations": 412,
+      "observed": 755507,
+      "expected": 737806.69,
+      "aggregate_oe": 1.024,
+      "median_oe": 0.7914,
+      "connectors": 6631,
+      "power_kw": 452910.2
+    },
+    {
+      "category": "写字楼",
+      "label_en": "Office Buildings",
+      "stations": 497,
+      "eligible_stations": 395,
+      "observed": 549360,
+      "expected": 488367.59,
+      "aggregate_oe": 1.1249,
+      "median_oe": 0.7218,
+      "connectors": 5950,
+      "power_kw": 309436.5
+    },
+    {
+      "category": "工业园区",
+      "label_en": "Industrial Parks",
+      "stations": 157,
+      "eligible_stations": 119,
+      "observed": 153247,
+      "expected": 126197.5,
+      "aggregate_oe": 1.2143,
+      "median_oe": 0.5663,
+      "connectors": 2099,
+      "power_kw": 102586.0
+    },
+    {
+      "category": "大型文体设施",
+      "label_en": "Cultural & Sports Venues",
+      "stations": 121,
+      "eligible_stations": 100,
+      "observed": 237129,
+      "expected": 230462.73,
+      "aggregate_oe": 1.0289,
+      "median_oe": 0.6524,
+      "connectors": 1716,
+      "power_kw": 167338.0
+    },
+    {
+      "category": "交通枢纽",
+      "label_en": "Transit Hubs",
+      "stations": 65,
+      "eligible_stations": 57,
+      "observed": 175867,
+      "expected": 220714.6,
+      "aggregate_oe": 0.7968,
+      "median_oe": 0.646,
+      "connectors": 1196,
+      "power_kw": 62817.0
+    },
+    {
+      "category": "路边停车位",
+      "label_en": "Curbside Parking",
+      "stations": 55,
+      "eligible_stations": 46,
+      "observed": 123311,
+      "expected": 126242.66,
+      "aggregate_oe": 0.9768,
+      "median_oe": 0.8342,
+      "connectors": 709,
+      "power_kw": 80982.0
+    },
+    {
+      "category": "城际高速服务区",
+      "label_en": "Highway Service Areas",
+      "stations": 51,
+      "eligible_stations": 44,
+      "observed": 118054,
+      "expected": 103085.03,
+      "aggregate_oe": 1.1452,
+      "median_oe": 0.7047,
+      "connectors": 548,
+      "power_kw": 37980.0
+    },
+    {
+      "category": "城市绿地",
+      "label_en": "Urban Green Spaces",
+      "stations": 31,
+      "eligible_stations": 16,
+      "observed": 21037,
+      "expected": 22084.63,
+      "aggregate_oe": 0.9526,
+      "median_oe": 0.7896,
+      "connectors": 241,
+      "power_kw": 14404.0
+    },
+    {
+      "category": "风景区",
+      "label_en": "Scenic Areas",
+      "stations": 12,
+      "eligible_stations": 10,
+      "observed": 981,
+      "expected": 1326.9,
+      "aggregate_oe": 0.7393,
+      "median_oe": 1.0343,
+      "connectors": 94,
+      "power_kw": 2323.0
+    },
+    {
+      "category": "出租车",
+      "label_en": "Taxi Stations",
+      "stations": 10,
+      "eligible_stations": 9,
+      "observed": 7659,
+      "expected": 6416.1,
+      "aggregate_oe": 1.1937,
+      "median_oe": 0.3595,
+      "connectors": 427,
+      "power_kw": 8225.0
+    },
+    {
+      "category": "公交场站",
+      "label_en": "Bus Depots",
+      "stations": 4,
+      "eligible_stations": 2,
+      "observed": 9777,
+      "expected": 1418.09,
+      "aggregate_oe": 6.8945,
+      "median_oe": 38.0799,
+      "connectors": 130,
+      "power_kw": 20670.0
+    },
+    {
+      "category": "加油加气站",
+      "label_en": "Fuel & Gas Stations",
+      "stations": 2,
+      "eligible_stations": 2,
+      "observed": 10705,
+      "expected": 11054.75,
+      "aggregate_oe": 0.9684,
+      "median_oe": 1.0378,
+      "connectors": 36,
+      "power_kw": 2160.0
+    }
+  ],
+  "oe_histogram": [
+    {
+      "bin": "0–0.25",
+      "count": 760
+    },
+    {
+      "bin": "0.25–0.50",
+      "count": 1010
+    },
+    {
+      "bin": "0.50–0.75",
+      "count": 878
+    },
+    {
+      "bin": "0.75–1.00",
+      "count": 740
+    },
+    {
+      "bin": "1.00–1.25",
+      "count": 615
+    },
+    {
+      "bin": "1.25–1.50",
+      "count": 488
+    },
+    {
+      "bin": "1.50–2.00",
+      "count": 642
+    },
+    {
+      "bin": "2.00–3.00",
+      "count": 640
+    },
+    {
+      "bin": "3.00–5.00",
+      "count": 272
+    },
+    {
+      "bin": "5.00+",
+      "count": 79
+    }
+  ],
+  "hourly_profile": [
+    {
+      "hour": "00:00",
+      "jan_relative_rate": 1.0,
+      "jul_relative_rate": 1.5888
+    },
+    {
+      "hour": "01:00",
+      "jan_relative_rate": 0.6575,
+      "jul_relative_rate": 1.044
+    },
+    {
+      "hour": "02:00",
+      "jan_relative_rate": 0.4464,
+      "jul_relative_rate": 0.7133
+    },
+    {
+      "hour": "03:00",
+      "jan_relative_rate": 0.2729,
+      "jul_relative_rate": 0.5913
+    },
+    {
+      "hour": "04:00",
+      "jan_relative_rate": 0.2296,
+      "jul_relative_rate": 0.6828
+    },
+    {
+      "hour": "05:00",
+      "jan_relative_rate": 0.2722,
+      "jul_relative_rate": 1.2989
+    },
+    {
+      "hour": "06:00",
+      "jan_relative_rate": 0.2181,
+      "jul_relative_rate": 1.5202
+    },
+    {
+      "hour": "07:00",
+      "jan_relative_rate": 0.1563,
+      "jul_relative_rate": 1.6186
+    },
+    {
+      "hour": "08:00",
+      "jan_relative_rate": 0.204,
+      "jul_relative_rate": 2.3542
+    },
+    {
+      "hour": "09:00",
+      "jan_relative_rate": 0.1556,
+      "jul_relative_rate": 1.7789
+    },
+    {
+      "hour": "10:00",
+      "jan_relative_rate": 0.1858,
+      "jul_relative_rate": 1.5798
+    },
+    {
+      "hour": "11:00",
+      "jan_relative_rate": 0.4795,
+      "jul_relative_rate": 1.6718
+    },
+    {
+      "hour": "12:00",
+      "jan_relative_rate": 0.8968,
+      "jul_relative_rate": 1.9269
+    },
+    {
+      "hour": "13:00",
+      "jan_relative_rate": 1.2412,
+      "jul_relative_rate": 2.7205
+    },
+    {
+      "hour": "14:00",
+      "jan_relative_rate": 1.3216,
+      "jul_relative_rate": 2.4266
+    },
+    {
+      "hour": "15:00",
+      "jan_relative_rate": 1.5035,
+      "jul_relative_rate": 2.4984
+    },
+    {
+      "hour": "16:00",
+      "jan_relative_rate": 1.5349,
+      "jul_relative_rate": 2.1307
+    },
+    {
+      "hour": "17:00",
+      "jan_relative_rate": 1.4325,
+      "jul_relative_rate": 1.8927
+    },
+    {
+      "hour": "18:00",
+      "jan_relative_rate": 1.4678,
+      "jul_relative_rate": 1.945
+    },
+    {
+      "hour": "19:00",
+      "jan_relative_rate": 1.518,
+      "jul_relative_rate": 2.055
+    },
+    {
+      "hour": "20:00",
+      "jan_relative_rate": 1.4024,
+      "jul_relative_rate": 1.8028
+    },
+    {
+      "hour": "21:00",
+      "jan_relative_rate": 1.2299,
+      "jul_relative_rate": 1.5177
+    },
+    {
+      "hour": "22:00",
+      "jan_relative_rate": 1.4181,
+      "jul_relative_rate": 1.9564
+    },
+    {
+      "hour": "23:00",
+      "jan_relative_rate": 1.7747,
+      "jul_relative_rate": 2.8094
+    }
+  ]
+}

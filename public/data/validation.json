@@ -1,0 +1,323 @@
+{
+  "overall_verdict": "IDENTICAL",
+  "reference": "Accepted Phase 3 revision (phase3r_*)",
+  "azure_environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.35",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "duckdb": "2.0.1",
+    "scipy": "1.18.1"
+  },
+  "reference_environment": {
+    "python": "3.13.18",
+    "platform": "Linux x86-64",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "duckdb": "2.0.1",
+    "scipy": "1.18.1"
+  },
+  "runtime": {
+    "total_seconds": 5594.3,
+    "peak_memory_gb": 3.81
+  },
+  "coefficients_by_fold": [
+    {
+      "specification": "interaction_nb2",
+      "status": "IDENTICAL",
+      "max_abs_diff": 2.28e-12,
+      "term": "hour_07_x_july (fold 3)"
+    },
+    {
+      "specification": "interaction_poisson",
+      "status": "IDENTICAL",
+      "max_abs_diff": 1.894e-12,
+      "term": "intercept (fold 3)"
+    },
+    {
+      "specification": "additive_nb2",
+      "status": "IDENTICAL",
+      "max_abs_diff": 1.574e-12,
+      "term": "intercept (fold 2)"
+    }
+  ],
+  "nb2_dispersion": [
+    {
+      "specification": "additive_nb2",
+      "fold": 0,
+      "azure": 2.016999,
+      "reference": 2.016999,
+      "abs_diff": 7.105e-15
+    },
+    {
+      "specification": "additive_nb2",
+      "fold": 1,
+      "azure": 2.045651,
+      "reference": 2.045651,
+      "abs_diff": 1.421e-14
+    },
+    {
+      "specification": "additive_nb2",
+      "fold": 2,
+      "azure": 2.02239,
+      "reference": 2.02239,
+      "abs_diff": 4.441e-16
+    },
+    {
+      "specification": "additive_nb2",
+      "fold": 3,
+      "azure": 2.025739,
+      "reference": 2.025739,
+      "abs_diff": 1.465e-14
+    },
+    {
+      "specification": "additive_nb2",
+      "fold": 4,
+      "azure": 1.976708,
+      "reference": 1.976708,
+      "abs_diff": 0.0
+    },
+    {
+      "specification": "interaction_nb2",
+      "fold": 0,
+      "azure": 1.865655,
+      "reference": 1.865655,
+      "abs_diff": 9.441e-13
+    },
+    {
+      "specification": "interaction_nb2",
+      "fold": 1,
+      "azure": 1.894936,
+      "reference": 1.894936,
+      "abs_diff": 1.117e-12
+    },
+    {
+      "specification": "interaction_nb2",
+      "fold": 2,
+      "azure": 1.870118,
+      "reference": 1.870118,
+      "abs_diff": 9.606e-13
+    },
+    {
+      "specification": "interaction_nb2",
+      "fold": 3,
+      "azure": 1.87223,
+      "reference": 1.87223,
+      "abs_diff": 9.566e-13
+    },
+    {
+      "specification": "interaction_nb2",
+      "fold": 4,
+      "azure": 1.827046,
+      "reference": 1.827046,
+      "abs_diff": 7.834e-13
+    }
+  ],
+  "oof_predictions": {
+    "rows_compared": 406466,
+    "rows_unmatched": 0,
+    "max_abs_diff": 1.238e-11,
+    "max_rel_diff": 2.391e-12,
+    "mean_abs_diff": 1.927e-13
+  },
+  "groupkfold_metrics": [
+    {
+      "specification": "additive_nb2",
+      "metric": "mae",
+      "azure": 0.836437,
+      "reference": 0.836437,
+      "rel_diff": 6.371e-15
+    },
+    {
+      "specification": "additive_nb2",
+      "metric": "rmse",
+      "azure": 2.281372,
+      "reference": 2.281372,
+      "rel_diff": 1.732e-14
+    },
+    {
+      "specification": "additive_nb2",
+      "metric": "mean_poisson_deviance",
+      "azure": 1.530132,
+      "reference": 1.530132,
+      "rel_diff": 4.353e-15
+    },
+    {
+      "specification": "interaction_nb2",
+      "metric": "mae",
+      "azure": 0.820379,
+      "reference": 0.820379,
+      "rel_diff": 1.353e-16
+    },
+    {
+      "specification": "interaction_nb2",
+      "metric": "rmse",
+      "azure": 2.268887,
+      "reference": 2.268887,
+      "rel_diff": 2.936e-15
+    },
+    {
+      "specification": "interaction_nb2",
+      "metric": "mean_poisson_deviance",
+      "azure": 1.485824,
+      "reference": 1.485824,
+      "rel_diff": 1.644e-15
+    },
+    {
+      "specification": "interaction_poisson",
+      "metric": "mae",
+      "azure": 0.819256,
+      "reference": 0.819256,
+      "rel_diff": 3.659e-15
+    },
+    {
+      "specification": "interaction_poisson",
+      "metric": "rmse",
+      "azure": 2.214014,
+      "reference": 2.214014,
+      "rel_diff": 6.017e-16
+    },
+    {
+      "specification": "interaction_poisson",
+      "metric": "mean_poisson_deviance",
+      "azure": 1.462778,
+      "reference": 1.462778,
+      "rel_diff": 9.108e-16
+    }
+  ],
+  "chronological_holdout": {
+    "station_months_scored": 14149,
+    "metrics": [
+      {
+        "specification": "baseline_station_mean",
+        "metric": "mae",
+        "azure": 0.732447,
+        "reference": 0.732447,
+        "rel_diff": 0.0
+      },
+      {
+        "specification": "baseline_station_mean",
+        "metric": "rmse",
+        "azure": 2.002245,
+        "reference": 2.002245,
+        "rel_diff": 0.0
+      },
+      {
+        "specification": "baseline_station_mean",
+        "metric": "mean_poisson_deviance",
+        "azure": 1.217256,
+        "reference": 1.217256,
+        "rel_diff": 0.0
+      },
+      {
+        "specification": "additive_nb2",
+        "metric": "mae",
+        "azure": 0.809056,
+        "reference": 0.809056,
+        "rel_diff": 1.647e-15
+      },
+      {
+        "specification": "additive_nb2",
+        "metric": "rmse",
+        "azure": 2.170438,
+        "reference": 2.170438,
+        "rel_diff": 1.044e-14
+      },
+      {
+        "specification": "additive_nb2",
+        "metric": "mean_poisson_deviance",
+        "azure": 1.44534,
+        "reference": 1.44534,
+        "rel_diff": 3.994e-15
+      },
+      {
+        "specification": "interaction_nb2",
+        "metric": "mae",
+        "azure": 0.787564,
+        "reference": 0.787564,
+        "rel_diff": 4.878e-14
+      },
+      {
+        "specification": "interaction_nb2",
+        "metric": "rmse",
+        "azure": 2.141422,
+        "reference": 2.141422,
+        "rel_diff": 2.779e-14
+      },
+      {
+        "specification": "interaction_nb2",
+        "metric": "mean_poisson_deviance",
+        "azure": 1.384293,
+        "reference": 1.384293,
+        "rel_diff": 3.898e-14
+      },
+      {
+        "specification": "interaction_poisson",
+        "metric": "mae",
+        "azure": 0.790237,
+        "reference": 0.790237,
+        "rel_diff": 6.463e-15
+      },
+      {
+        "specification": "interaction_poisson",
+        "metric": "rmse",
+        "azure": 2.091342,
+        "reference": 2.091342,
+        "rel_diff": 2.761e-15
+      },
+      {
+        "specification": "interaction_poisson",
+        "metric": "mean_poisson_deviance",
+        "azure": 1.370399,
+        "reference": 1.370399,
+        "rel_diff": 1.134e-15
+      }
+    ]
+  },
+  "station_oe_rankings": {
+    "stations_compared": 8506,
+    "spearman_correlation": 1.0,
+    "mean_abs_rank_shift": 0.0,
+    "max_abs_rank_shift": 1,
+    "max_rel_oe_diff": 1.938e-12,
+    "observed_counts_identical": true
+  },
+  "summary_table": [
+    {
+      "quantity": "Coefficients (all folds, all specs)",
+      "max_difference": "2.280e-12",
+      "verdict": "IDENTICAL",
+      "likely_cause": "within solver tolerance"
+    },
+    {
+      "quantity": "NB2 alpha by fold",
+      "max_difference": "1.117e-12",
+      "verdict": "IDENTICAL",
+      "likely_cause": "within solver tolerance"
+    },
+    {
+      "quantity": "Out-of-fold predictions (relative)",
+      "max_difference": "2.391e-12",
+      "verdict": "IDENTICAL",
+      "likely_cause": "within solver tolerance"
+    },
+    {
+      "quantity": "GroupKFold mean metrics",
+      "max_difference": "1.732e-14",
+      "verdict": "IDENTICAL",
+      "likely_cause": "within solver tolerance"
+    },
+    {
+      "quantity": "Chronological metrics",
+      "max_difference": "4.878e-14",
+      "verdict": "IDENTICAL",
+      "likely_cause": "within solver tolerance"
+    },
+    {
+      "quantity": "Station O/E (relative)",
+      "max_difference": "1.938e-12",
+      "verdict": "IDENTICAL",
+      "likely_cause": "within solver tolerance"
+    }
+  ]
+}
